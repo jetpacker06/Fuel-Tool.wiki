@@ -1,7 +1,7 @@
 # Thanks for using Fuel Tool! 
 ## Here's the basics.
 ### Setup
-Run the game once to generate the file `custom_fuels.json`. Close the game, then you can edit it.   
+Run the game once to generate the file `custom_fuels.json` in the config folder. Close the game, then you can edit it.   
 ### Adding a fuel   
 `{   
 "item.minecraft.stone_sword":200   
