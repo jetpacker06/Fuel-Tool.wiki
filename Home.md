@@ -1,13 +1,13 @@
 # Thanks for using Fuel Tool! 
 ## Here's the basics.
 ### Setup
-Run the game once to generate the file `custom_fuels.json` in the config folder. Close the game, then you can edit it.   
+Run the game once to generate the file `custom_fuels.json` in the config folder.   
+![3](https://user-images.githubusercontent.com/90773155/170601952-ee0b69d4-4c32-496a-ac83-3d44dbe0c136.png)   
 ### Adding a fuel   
 `{   
 "item.minecraft.stone_sword":200   
 }`   
 The above example sets a stone sword to burn for 200 ticks, or 10 seconds, which will smelt exactly one item.   
-![Screenshot 2022-05-26 184420](https://user-images.githubusercontent.com/90773155/170600966-65b02d92-e9e6-4490-b53f-182c89e48d4f.png)
 
 ### Adding a fuel that has a block form   
 `{   
