@@ -1,5 +1,5 @@
-Welcome to the Fuel-Tool wiki!   
-The basics:   
+# Thanks for using Fuel Tool! 
+## Here's the basics:   
 `Adding an item:`   
 {   
 "item.minecraft.stone_sword":200   
@@ -16,4 +16,4 @@ The above example sets stone to burn for 200 ticks. If an item can come as a blo
 {   
 "item.minecraft.coal":0   
 }   
-The above example stops coal from being used as fuel.
+The above example stops coal from being used as fuel. It cannot even be inserted into the furnace fuel slot anymore.
