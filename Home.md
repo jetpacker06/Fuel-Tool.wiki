@@ -7,6 +7,7 @@ Run the game once to generate the file `custom_fuels.json` in the config folder.
 "item.minecraft.stone_sword":200   
 }`   
 The above example sets a stone sword to burn for 200 ticks, or 10 seconds, which will smelt exactly one item.   
+![Screenshot 2022-05-26 184420](https://user-images.githubusercontent.com/90773155/170600966-65b02d92-e9e6-4490-b53f-182c89e48d4f.png)
 
 ### Adding a fuel that has a block form   
 `{   
