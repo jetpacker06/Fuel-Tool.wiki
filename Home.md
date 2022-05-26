@@ -1,18 +1,18 @@
 # Thanks for using Fuel Tool! 
 ## Here's the basics:   
-###Adding an item:   
+### Adding a fuel:   
 {   
 "item.minecraft.stone_sword":200   
 }   
 The above example sets a stone sword to burn for 200 ticks, or 10 seconds, which will smelt exactly one item.   
 
-###Adding an item that has a block form:   
+### Adding an item that has a block form:   
 {   
 "block.minecraft.stone":200   
 }   
 The above example sets stone to burn for 200 ticks. If an item can come as a block, you must list it as a block.
 
-###Removing a fuel:   
+### Removing a fuel:   
 {   
 "item.minecraft.coal":0   
 }   
