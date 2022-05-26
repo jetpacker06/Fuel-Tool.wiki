@@ -18,4 +18,11 @@ The above example sets stone to burn for 200 ticks. If an item can come as a blo
 {   
 "item.minecraft.coal":0   
 }   
-The above example stops coal from being used as fuel. It cannot even be inserted into the furnace fuel slot anymore.
+The above example stops coal from being used as fuel. It cannot even be inserted into the furnace fuel slot anymore.   
+
+### [IMPORTANT] Adding multiple fuels   
+{   
+"item.minecraft.diamond":200,   
+"block.minecraft.cobblestone":400   
+}   
+**By JSON convention, multiple items must be separated by a comma.**
