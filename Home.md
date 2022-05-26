@@ -12,7 +12,7 @@ The above example sets a stone sword to burn for 200 ticks, or 10 seconds, which
 }   
 The above example sets stone to burn for 200 ticks. If an item can come as a block, you must list it as a block.
 
-`Removing a fuel:`
+`Removing a fuel:`   
 {   
 "item.minecraft.coal":0   
 }   
